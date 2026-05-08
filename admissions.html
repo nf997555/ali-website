@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admissions | Noor Ul Byan Quran Academy</title>
+  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="scrolled">
+    <div class="container">
+      <nav class="navbar">
+        <a href="index.html" class="logo">
+          <img src="logo.jpeg" alt="Noor Ul Byan Logo" style="height: 60px; object-fit: contain;">
+        </a>
+        <div class="menu-toggle"><i class="fa-solid fa-bars"></i></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="courses.html">Courses</a>
+          <a href="admissions.html" class="active">Admissions</a>
+          <a href="resources.html">Resources</a>
+          <a href="community.html">Community</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="page-header">
+    <div class="container">
+      <h1 style="color: white; font-size: 3rem; margin-bottom: 1rem;">Online Admissions</h1>
+      <p style="color: #cbd5e1; max-width: 600px; margin: 0 auto; font-size: 1.1rem;">Begin your journey of knowledge by registering for our upcoming sessions. Fill out the application form below.</p>
+    </div>
+  </section>
+
+  <!-- Admission Form -->
+  <section style="background-color: var(--bg-color);">
+    <div class="container" style="max-width: 800px;">
+      <div style="background: var(--bg-white); padding: 3rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg);">
+        <h2 style="color: var(--primary-dark); margin-bottom: 2rem; border-bottom: 1px solid #e2e8f0; padding-bottom: 1rem;">Student Registration Form</h2>
+        
+        <form action="#" method="POST" enctype="multipart/form-data">
+          
+          <!-- Personal Details -->
+          <h3 style="margin-bottom: 1rem; color: var(--text-dark);">1. Personal Details</h3>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label class="form-label">First Name *</label>
+              <input type="text" class="form-control" required placeholder="Enter first name">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Last Name *</label>
+              <input type="text" class="form-control" required placeholder="Enter last name">
+            </div>
+          </div>
+          
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+            <div class="form-group">
+              <label class="form-label">Email Address *</label>
+              <input type="email" class="form-control" required placeholder="Enter email">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Phone Number *</label>
+              <input type="tel" class="form-control" required placeholder="Enter phone number">
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label class="form-label">Country of Residence *</label>
+            <select class="form-control" required>
+              <option value="">Select Country</option>
+              <option value="US">United States</option>
+              <option value="UK">United Kingdom</option>
+              <option value="CA">Canada</option>
+              <option value="AU">Australia</option>
+              <option value="PK">Pakistan</option>
+              <option value="UAE">United Arab Emirates</option>
+            </select>
+          </div>
+
+          <!-- Course Selection -->
+          <h3 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--text-dark);">2. Course Selection</h3>
+          <div class="form-group">
+            <label class="form-label">Select Course *</label>
+            <select class="form-control" required>
+              <option value="">Choose a course</option>
+              <option value="tajweed">Noorani Qaida & Tajweed Basics</option>
+              <option value="hifz">Quran Memorization (Hifz)</option>
+              <option value="arabic">Quranic Arabic Comprehension</option>
+              <option value="fiqh">Foundations of Fiqh & Hadith</option>
+              <option value="finance">Introduction to Islamic Finance</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label">Preferred Class Timings</label>
+            <input type="text" class="form-control" placeholder="e.g., Weekends Morning (EST)">
+          </div>
+
+          <!-- Documents -->
+          <h3 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--text-dark);">3. Required Documents</h3>
+          <p style="font-size: 0.9rem; color: var(--text-light); margin-bottom: 1rem;">Please upload a copy of your identification (Passport/ID Card) and any previous qualification certificates.</p>
+          <div class="form-group">
+            <label class="form-label">Upload Identification Document (PDF, JPG, PNG)</label>
+            <input type="file" class="form-control" accept=".pdf,.jpg,.jpeg,.png">
+          </div>
+          
+          <!-- Payment Mockup -->
+          <h3 style="margin-top: 2rem; margin-bottom: 1rem; color: var(--text-dark);">4. Payment details</h3>
+          <div style="background: #f8fafc; padding: 1.5rem; border: 1px solid #e2e8f0; border-radius: var(--radius-md); margin-bottom: 2rem;">
+            <p style="margin-bottom: 1rem; font-weight: 500;">Secure Online Payment <i class="fa-solid fa-lock" style="color: #10b981;"></i></p>
+            <div class="form-group">
+              <label class="form-label">Card Number</label>
+              <input type="text" class="form-control" placeholder="XXXX XXXX XXXX XXXX">
+            </div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 1rem;">
+              <div class="form-group">
+                <label class="form-label">Expiry Date</label>
+                <input type="text" class="form-control" placeholder="MM/YY">
+              </div>
+              <div class="form-group">
+                <label class="form-label">CVV</label>
+                <input type="text" class="form-control" placeholder="123">
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; font-size: 1.1rem; padding: 1rem;">Submit Application & Pay</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-bottom" style="border-top: none;">
+        &copy; 2026 Noor Ul Byan Quran Academy. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/1234567890" class="whatsapp-float" target="_blank" rel="noopener noreferrer" title="Contact us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+</body>
+</html>
+
